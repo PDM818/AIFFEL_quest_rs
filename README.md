@@ -1,76 +1,65 @@
-\# AIFFEL\_quest\_rs
-
-
+# AIFFEL_quest_rs
 
 AIFFEL 과정에서 학습한 내용과 퀘스트 수행 결과를 기록하는 저장소입니다.
 
-
-
-\## Directory Structure
-
-
+## Directory Structure
 
 ```bash
-
-AIFFEL\_quest\_rs
-
+AIFFEL_quest_rs
 ├── README.md
-
 ├── MainQuest
-
-│   ├── MainQuest\_01
-
-│   ├── MainQuest\_02
-
-│   ├── MainQuest\_03
-
-│   ├── MainQuest\_04
-
-│   └── MainQuest\_05
-
+│   ├── MainQuest_01_딥러닝 몰아보기 모듈(3)
+│   │   └── README.md
+│   ├── MainQuest_02_DLthon 모듈(4)
+│   │   └── README.md
+│   ├── MainQuest_03_Deep Dive! 모듈(5)
+│   │   └── README.md
+│   ├── MainQuest_04_Pre-365챌린지 모듈(7)
+│   │   └── README.md
+│   └── MainQuest_05_365챌린지 모듈(9)
+│       └── README.md
 ├── Exploration
-
-│   ├── Exploration\_01
-
-│   ├── Exploration\_02
-
-│   ├── Exploration\_03
-
-│   ├── Exploration\_04
-
-│   ├── Exploration\_05
-
-│   ├── Exploration\_06
-
-│   ├── Exploration\_07
-
-│   └── Exploration\_08
-
+│   ├── Exploration_01_인물사진
+│   │   └── README.md
+│   ├── Exploration_02_ResNet
+│   │   └── README.md
+│   ├── Exploration_03_Augmentation
+│   │   └── README.md
+│   ├── Exploration_04_의료영상
+│   │   └── README.md
+│   ├── Exploration_05_감정분석
+│   │   └── README.md
+│   ├── Exploration_06_토크나이저
+│   │   └── README.md
+│   ├── Exploration_07_요약
+│   │   └── README.md
+│   └── Exploration_08_딥러닝 몰아보기 모듈(3)
+│       └── README.md
 └── DeepDive
-
-&#x20;   ├── DeepDive\_01
-
-&#x20;   ├── DeepDive\_02
-
-&#x20;   ├── DeepDive\_03
-
-&#x20;   ├── DeepDive\_04
-
-&#x20;   ├── DeepDive\_05
-
-&#x20;   ├── DeepDive\_06
-
-&#x20;   ├── DeepDive\_07
-
-&#x20;   ├── DeepDive\_08
-
-&#x20;   └── DeepDive\_09
-
+    ├── DeepDive_01
+    │   └── README.md
+    ├── DeepDive_02
+    │   └── README.md
+    ├── DeepDive_03
+    │   └── README.md
+    ├── DeepDive_04
+    │   └── README.md
+    ├── DeepDive_05
+    │   └── README.md
+    ├── DeepDive_06
+    │   └── README.md
+    ├── DeepDive_07
+    │   └── README.md
+    ├── DeepDive_08
+    │   └── README.md
+    └── DeepDive_09
+        └── README.md
 ```
 
+## 학습 기록
 
+- MainQuest: 메인 퀘스트 수행 기록
+- Exploration: 탐험 퀘스트 수행 기록
+- DeepDive: 심화 학습 및 퀘스트 수행 기록
 
-각 퀘스트 폴더에는 README.md(PRT)가 포함되어 있으며,
-
-퀘스트 수행에 따라 학습 결과물을 추가할 예정입니다.
-
+각 퀘스트 폴더에는 PRT(Peer Review Template)가 포함되어 있으며, 퀘스트 진행에 따라 학습 결과물과 .ipynb 파일을 추가할 예정입니다.
